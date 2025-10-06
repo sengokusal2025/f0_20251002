@@ -1,0 +1,15 @@
+# MCP Server Dependencies for f0_make_randomvalues
+# Python 3.8+ required
+
+# Core MCP SDK
+mcp>=1.0.0
+
+# FastMCP framework for easy server development
+fastmcp>=0.1.0
+
+# Data validation and serialization
+pydantic>=2.0.0
+
+# Optional: Development and testing
+pytest>=7.0.0
+pytest-asyncio>=0.21.0

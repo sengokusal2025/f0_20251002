@@ -1,0 +1,13 @@
+# f0_make_randomvalues dependencies
+# This function block uses Python standard library only
+
+# Python version requirement
+# Requires Python >= 3.8
+
+# No external dependencies required
+# All functionality is provided by built-in modules:
+# - random: for random number generation
+# - csv: for CSV file I/O
+# - pathlib: for path operations
+# - argparse: for command-line argument parsing
+# - typing: for type hints
